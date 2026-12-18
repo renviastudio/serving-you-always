@@ -1,0 +1,51 @@
+@import "tailwindcss" source("../..");
+
+@theme {
+  --font-display: "Bodoni Moda", Didot, "Bodoni MT", "Times New Roman", serif;
+  --font-script: "Great Vibes", "Snell Roundhand", cursive;
+  --font-sans: "Outfit", "Avenir Next", "Segoe UI", sans-serif;
+  --font-fa: "Vazirmatn", "Outfit", sans-serif;
+
+  --color-ivory: #f4efe6;
+  --color-court: #1d6eae;
+  --color-ink: #0c2744;
+}
+
+.logo-type {
+  font-size: clamp(2.15rem, min(8vh, 11vw), 6.5rem);
+}
+
+.logo-script {
+  font-size: clamp(3rem, min(10vh, 15vw), 8.5rem);
+  line-height: 0.7;
+}
+
+.tagline {
+  font-size: clamp(0.62rem, min(1.35vh, 2.8vw), 0.78rem);
+}
+
+.credit {
+  font-size: clamp(0.58rem, 2.5vw, 0.72rem);
+  letter-spacing: 0.14em;
+}
+
+@media (min-width: 640px) {
+  .credit {
+    letter-spacing: 0.28em;
+  }
+}
+
+.field {
+  margin-top: 0.25rem;
+  width: 100%;
+  border-radius: 0.75rem;
+  border: 1px solid rgb(255 255 255 / 0.2);
+  background: rgb(255 255 255 / 0.1);
+  padding: 0.75rem 1rem;
+  outline: none;
+}
+
+.field:focus {
+  border-color: rgb(255 255 255 / 0.7);
+  box-shadow: 0 0 0 3px rgb(255 255 255 / 0.15);
+}

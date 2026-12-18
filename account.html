@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>حساب کاربری</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./assets/css/output.css" />
+  </head>
+  <body class="font-fa min-h-dvh bg-court text-ivory antialiased">
+    <img
+      src="./assets/images/court.jpg"
+      alt=""
+      class="pointer-events-none fixed inset-0 h-full w-full object-cover"
+    />
+    <div class="fixed inset-0 bg-ink/55"></div>
+
+    <main class="relative z-10 mx-auto flex min-h-dvh w-full max-w-lg flex-col justify-center px-4 py-8 sm:px-5 sm:py-10">
+      <a href="./index.html" class="mb-6 text-sm text-white/80">بازگشت به صفحه اصلی</a>
+
+      <section id="gate" class="rounded-3xl border border-white/15 bg-ink/80 p-5 shadow-2xl backdrop-blur-md sm:p-8">
+        <p class="text-sm text-white/60">پورتال مشتری</p>
+        <h1 class="mt-2 text-2xl font-semibold sm:text-3xl">ورود به حساب</h1>
+        <p class="mt-2 text-sm leading-7 text-white/75">
+          برای دیدن روزها و ساعت‌های رزرو، اول نام، ایمیل و رمز خود را ثبت کنید.
+        </p>
+
+        <div class="mt-6 grid grid-cols-2 rounded-full bg-white/10 p-1 text-sm">
+          <button id="tab-login" type="button" class="rounded-full bg-ivory px-4 py-2 font-medium text-ink">ورود</button>
+          <button id="tab-register" type="button" class="rounded-full px-4 py-2 text-white/80">ثبت‌نام</button>
+        </div>
+
+        <form id="login-form" class="mt-6 space-y-4">
+          <label class="block text-sm" for="login-email">
+            ایمیل
+            <input id="login-email" name="email" type="email" required autocomplete="email" class="field" placeholder="you@email.com" />
+          </label>
+          <label class="block text-sm" for="login-password">
+            رمز عبور
+            <input id="login-password" name="password" type="password" required autocomplete="current-password" class="field" />
+          </label>
+          <p id="login-error" class="hidden text-sm text-[#ffd0c2]" role="alert"></p>
+          <button type="submit" class="w-full rounded-full bg-ivory py-3 font-medium text-ink">ورود و دیدن ساعت‌ها</button>
+        </form>
+
+        <form id="register-form" class="mt-6 hidden space-y-4">
+          <label class="block text-sm" for="register-name">
+            نام
+            <input id="register-name" name="name" required autocomplete="name" class="field" />
+          </label>
+          <label class="block text-sm" for="register-email">
+            ایمیل
+            <input id="register-email" name="email" type="email" required autocomplete="email" class="field" />
+          </label>
+          <label class="block text-sm" for="register-password">
+            رمز عبور
+            <input id="register-password" name="password" type="password" required minlength="6" autocomplete="new-password" class="field" />
+          </label>
+          <p id="register-error" class="hidden text-sm text-[#ffd0c2]" role="alert"></p>
+          <button type="submit" class="w-full rounded-full bg-ivory py-3 font-medium text-ink">ساخت حساب</button>
+        </form>
+      </section>
+
+      <section id="profile" class="hidden rounded-3xl border border-white/15 bg-ink/80 p-5 shadow-2xl backdrop-blur-md sm:p-8">
+        <div class="flex items-center gap-4">
+          <div id="avatar" class="grid size-14 shrink-0 place-items-center rounded-full bg-ivory text-xl font-semibold text-ink sm:size-16"></div>
+          <div class="min-w-0">
+            <p class="text-sm text-white/60">پروفایل</p>
+            <h1 id="profile-name" class="truncate text-2xl font-semibold"></h1>
+            <p id="profile-email" class="truncate text-sm text-white/75"></p>
+          </div>
+        </div>
+
+        <form id="profile-form" class="mt-6 space-y-4">
+          <label class="block text-sm" for="edit-name">
+            نام
+            <input id="edit-name" name="name" required class="field" />
+          </label>
+          <label class="block text-sm" for="edit-email">
+            ایمیل
+            <input id="edit-email" name="email" type="email" required class="field" />
+          </label>
+          <label class="block text-sm" for="current-password">
+            رمز فعلی
+            <input id="current-password" name="currentPassword" type="password" required autocomplete="current-password" class="field" />
+          </label>
+          <label class="block text-sm" for="next-password">
+            رمز جدید
+            <input
+              id="next-password"
+              name="nextPassword"
+              type="password"
+              minlength="6"
+              autocomplete="new-password"
+              placeholder="اگر نمی‌خواهید عوض شود، خالی بگذارید"
+              class="field placeholder:text-white/40"
+            />
+          </label>
+          <p id="profile-message" class="hidden text-sm" role="status"></p>
+          <button type="submit" class="w-full rounded-full bg-ivory py-3 font-medium text-ink">ذخیره پروفایل</button>
+        </form>
+
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          <a href="./reserve.html" class="rounded-full bg-white/15 py-3 text-center font-medium">دیدن روزها و ساعت‌ها</a>
+          <button id="logout" type="button" class="rounded-full border border-white/25 py-3">خروج</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="./assets/js/auth.js"></script>
+    <script src="./assets/js/account.js"></script>
+  </body>
+</html>

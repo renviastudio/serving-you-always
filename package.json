@@ -1,0 +1,14 @@
+{
+  "name": "serving-you-always",
+  "version": "1.0.0",
+  "description": "Editorial tennis landing page with a customer account and court reservations.",
+  "scripts": {
+    "dev": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css --watch",
+    "build": "tailwindcss -i ./assets/css/input.css -o ./assets/css/output.css"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
